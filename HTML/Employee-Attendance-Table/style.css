@@ -1,0 +1,62 @@
+
+body {
+   background: linear-gradient(to right, #74ebd5, #9face6);
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+
+h1 {
+    margin-bottom: 30px;
+    color: #020202;
+}
+
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 80%;
+    background-color: white;
+    border-radius: 10px;
+    
+}
+
+
+caption {
+    font-size: 20px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+
+thead {
+    background-color: #4CAF50;
+    color: white;
+}
+
+
+th, td {
+    padding: 12px;
+    border: 2px solid #ddd;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+
+.present {
+    color: green;
+    font-weight: bold;
+}
+
+.absent {
+    color: red;
+    font-weight: bold;
+}
+
+
+h1::after {
+    content: " 📋";
+}
